@@ -1,0 +1,403 @@
+---
+title: "Manual_Usuario"
+output: html_document
+---
+
+# 1. Introducción
+
+El presente manual de usuario describe el funcionamiento básico del sistema **ClinicalLaboratory**, desarrollado como parte del curso de **Bases de Datos II**.\
+Su objetivo es guiar al usuario final en el uso de la interfaz web para gestionar:
+
+-   Pacientes
+-   Médicos
+-   Aseguradoras
+-   Pólizas Paciente–Aseguradora
+-   Reportes básicos del sistema
+
+Este documento está dirigido a personal administrativo y de laboratorio que utiliza el sistema en el día a día.
+
+# 2. Requisitos previos
+
+Para utilizar el sistema ClinicalLaboratory se requiere:
+
+-   Un navegador web actualizado (Chrome, Edge o Firefox).
+-   Conexión a la red donde se encuentre desplegado el sistema.
+-   La URL del sistema (por ejemplo: `http://localhost:4200/` o la dirección asignada por el administrador).
+-   Usuario y contraseña en caso de que se implemente autenticación.
+
+# 3. Pantalla principal e interfaz general
+
+Al acceder a la URL del sistema, se muestra la **pantalla principal** con el panel de reportes y el menú lateral.
+
+> 
+
+![Pantalla principal de ClinicalLaboratory](Captura%20de%20pantalla%202025-11-20%20062334.png)
+
+La interfaz se compone de:
+
+-   **Barra superior (header)**: muestra el nombre del sistema, la sección actual (por ejemplo, “Panel principal”) y el nombre del usuario.
+-   **Menú lateral (aside)**: contiene las opciones de navegación:
+    -   Panel / Reportes
+    -   Gestión clínica
+        -   Pacientes
+        -   Médicos
+        -   Aseguradoras
+        -   Pólizas
+-   **Área de contenido**: donde se muestran las tablas, formularios y reportes según la opción seleccionada en el menú.
+
+# 4. Navegación en el sistema
+
+Para navegar por el sistema:
+
+1.  Utilice el menú lateral para seleccionar el módulo deseado.
+2.  La opción **Gestión clínica** se puede expandir o contraer para ver los submódulos:
+    -   Pacientes
+    -   Médicos
+    -   Aseguradoras
+    -   Pólizas
+3.  Al hacer clic en cada módulo, el contenido central se actualiza con la tabla y los botones de acción correspondientes.
+
+> 
+
+![Menú lateral con Gestión clínica](Captura%20de%20pantalla%202025-11-20%20062450.png)
+
+# 5. Módulo Pacientes
+
+El módulo **Pacientes** permite registrar, consultar, editar y eliminar la información de los pacientes del laboratorio.
+
+## 5.1 Acceso al módulo y vista de listado
+
+1.  En el menú lateral, haga clic en **Gestión clínica → Pacientes**.
+2.  Se mostrará una tabla con los pacientes registrados, incluyendo:
+    -   Documento
+    -   Nombre completo
+    -   Sexo
+    -   Fecha de nacimiento
+    -   Teléfono
+    -   Email
+    -   Número de aseguradoras asociadas
+3.  En la parte superior de la tabla se dispone de:
+    -   Un campo de búsqueda (si está implementado).
+    -   Controles de paginación.
+
+> 
+
+![Listado de pacientes](Captura%20de%20pantalla%202025-11-20%20062552.png)
+
+## 5.2 Crear un nuevo paciente
+
+1.  Desde el módulo **Pacientes**, haga clic en el botón **“Nuevo paciente”**.
+
+2.  Se abrirá un cuadro de diálogo (formulario) con los campos:
+
+    -   Documento
+    -   Nombre
+    -   Apellidos
+    -   Sexo
+    -   Fecha de nacimiento
+    -   Teléfono
+    -   Email
+
+3.  Complete la información del paciente.
+
+4.  Haga clic en **“Guardar”** para registrar el paciente.
+
+5.  Si la operación es exitosa, la tabla se actualizará mostrando el nuevo registro.
+
+![Formulario para crear paciente](Captura%20de%20pantalla%202025-11-20%20062809.png) ![Formulario para crear paciente](Captura%20de%20pantalla%202025-11-20%20062957.png) \## 5.3 Editar un paciente
+
+1.  En el listado de pacientes, ubique la fila del paciente a modificar.
+2.  Haga clic en el botón de **editar** (ícono de lápiz).
+3.  Se abrirá el cuadro de diálogo con los datos actuales del paciente.
+4.  Modifique los campos necesarios (por ejemplo, teléfono o email).
+5.  Haga clic en **“Guardar”** para actualizar la información.
+
+> 
+
+![Editar datos de un paciente](Captura%20de%20pantalla%202025-11-20%20063159.png)
+
+## 5.4 Eliminar un paciente
+
+1.  En el listado de pacientes, ubique la fila del paciente a eliminar.
+2.  Haga clic en el botón de **eliminar** (ícono de basurero).
+3.  El sistema mostrará un mensaje de confirmación.
+4.  Confirme la eliminación.\
+5.  Si la operación es exitosa, el paciente desaparecerá de la tabla.
+
+> 
+
+![Confirmación de eliminación de paciente](Captura%20de%20pantalla%202025-11-20%20063224.png)
+
+# 6. Módulo Médicos
+
+El módulo **Médicos** permite gestionar la información de los médicos que están asociados a órdenes o resultados de laboratorio.
+
+## 6.1 Listado de médicos
+
+1.  En el menú lateral, seleccione **Gestión clínica → Médicos**.
+2.  Se presenta una tabla con los médicos registrados (nombre, especialidad, teléfono, correo, etc.).
+
+> 
+
+![Listado de médicos](Captura%20de%20pantalla%202025-11-20%20063347.png)
+
+## 6.2 Crear, editar y eliminar médicos
+
+El funcionamiento de este módulo es similar al de pacientes:
+
+-   **Crear médico**: botón “Nuevo médico”, completar el formulario y guardar.
+-   **Editar médico**: icono de lápiz en la fila correspondiente.
+-   **Eliminar médico**: icono de basurero con confirmación.
+
+> Crear:
+
+> ![](Captura%20de%20pantalla%202025-11-20%20063528.png)
+>
+> Editar:\
+> \
+>
+> ![](Captura%20de%20pantalla%202025-11-20%20063528.png)
+>
+> ![](Captura%20de%20pantalla%202025-11-20%20063933.png)\
+>
+> Eliminar:\
+> \
+> ![](Captura%20de%20pantalla%202025-11-20%20064134.png)
+
+# 7. Módulo Aseguradoras
+
+El módulo **Aseguradoras** administra las empresas aseguradoras que se pueden asociar a los pacientes.
+
+## 7.1 Listado de aseguradoras
+
+1.  En el menú lateral, seleccione **Gestión clínica → Aseguradoras**.
+
+2.  Se mostrará una tabla con:
+
+    -   Nombre de la aseguradora
+    -   Teléfono
+    -   Correo de contacto
+
+![Listado de aseguradoras](Captura%20de%20pantalla%202025-11-20%20064254.png)
+
+## 7.2 CRUD de aseguradoras
+
+La lógica de trabajo es análoga a la de pacientes y médicos:
+
+-   **Crear aseguradora**: botón para crear, formulario y guardar.
+-   **Editar aseguradora**: icono de lápiz.
+-   **Eliminar aseguradora**: icono de basurero con confirmación.
+
+> 
+
+Crear:\
+\
+![](Captura%20de%20pantalla%202025-11-20%20064254.png)
+
+![](Captura%20de%20pantalla%202025-11-20%20064525.png)
+
+Editar:
+
+![](Captura%20de%20pantalla%202025-11-20%20064525.png)\
+\
+![](Captura%20de%20pantalla%202025-11-20%20064803.png)
+
+![](Captura%20de%20pantalla%202025-11-20%20064919.png)
+
+Eliminar:\
+\
+![](Captura%20de%20pantalla%202025-11-20%20064919.png)
+
+![](Captura%20de%20pantalla%202025-11-20%20065015.png)
+
+![](Captura%20de%20pantalla%202025-11-20%20065045.png)
+
+# 8. Módulo Pólizas Paciente–Aseguradora
+
+El módulo **Pólizas** (InsurerPatient) permite vincular pacientes con aseguradoras mediante una póliza.
+
+## 8.1 Listado de pólizas
+
+1.  En el menú lateral, seleccione **Gestión clínica → Pólizas**.
+2.  Se muestra una tabla que incluye:
+    -   Paciente
+    -   Aseguradora
+    -   Número de póliza
+    -   Estado
+    -   Fecha de inicio y fecha de fin
+
+![Listado de pólizas](Captura%20de%20pantalla%202025-11-20%20065122.png)
+
+## 8.2 Crear una póliza
+
+1.  En el módulo de pólizas, pulse el botón de **nueva póliza**.
+2.  Seleccione:
+    -   Paciente
+    -   Aseguradora
+    -   Número de póliza
+    -   Estado
+    -   Fechas de vigencia
+3.  Haga clic en **Guardar**.
+
+> 
+
+![](Captura%20de%20pantalla%202025-11-20%20065122.png)
+
+![](Captura%20de%20pantalla%202025-11-20%20065434.png)
+
+![Formulario de póliza](Captura%20de%20pantalla%202025-11-20%20065458.png)
+
+## 8.3 Editar y eliminar pólizas
+
+-   **Editar póliza**: utilizar el icono de lápiz para modificar datos.
+-   **Eliminar póliza**: utilizar el icono de basurero y confirmar la operación.
+
+Editar:
+
+![](Captura%20de%20pantalla%202025-11-20%20065458.png)
+
+![](Captura%20de%20pantalla%202025-11-20%20065636.png)
+
+![](Captura%20de%20pantalla%202025-11-20%20065812.png)
+
+![](Captura%20de%20pantalla%202025-11-20%20065845.png)
+
+Eliminar:
+
+![](Captura%20de%20pantalla%202025-11-20%20070009.png)
+
+![](Captura%20de%20pantalla%202025-11-20%20070042.png)
+
+# 9. Módulo Órdenes de laboratorio
+
+El módulo **Órdenes** permite registrar y gestionar las órdenes de laboratorio asociadas a los pacientes y médicos.
+
+## 9.1 Listado de órdenes
+
+1.  En el menú lateral, haga clic en **Órdenes**.
+2.  Se mostrará una tabla con las órdenes registradas, que incluye campos como:
+    -   Paciente (ID o nombre)
+    -   Médico (ID)
+    -   Prioridad
+    -   Estado (Pending, In progress, Reported, etc.)
+    -   Fecha de la orden
+
+> ![](images/clipboard-792688000.png)
+
+## 9.2 Crear una nueva orden
+
+1.  En el módulo **Órdenes**, pulse el botón **“Nueva orden”**.
+2.  Se abrirá un formulario donde debe seleccionar:
+    -   Paciente
+    -   Médico
+    -   Prioridad (por ejemplo, Normal, Urgente)
+    -   Estado inicial de la orden
+    -   Fecha de la orden (si no se define, puede tomarse la fecha actual)
+3.  Complete los campos obligatorios.
+4.  Haga clic en **“Guardar”** para registrar la orden.
+5.  La nueva orden aparecerá en el listado.
+
+Crear:
+
+![](images/clipboard-4104588497.png)
+
+![](images/clipboard-708836220.png)
+
+## 9.3 Editar una orden
+
+1.  En el listado de órdenes, ubique la orden a modificar.
+2.  Haga clic en el ícono de **editar** (lápiz).
+3.  Actualice los datos necesarios (por ejemplo, prioridad o estado).
+4.  Haga clic en **“Guardar”** para aplicar los cambios.
+
+![](images/clipboard-3854293942.png)
+
+![](images/clipboard-2465872935.png)
+
+![](images/clipboard-3250719882.png)
+
+![](images/clipboard-1163269661.png)
+
+## 9.4 Eliminar una orden
+
+1.  En la tabla de órdenes, seleccione la orden a eliminar.
+2.  Presione el ícono de **eliminar** (basurero).
+3.  Confirme la acción en el mensaje que muestre el sistema.
+4.  La orden dejará de aparecer en el listado.
+
+Eliminar:
+
+![](images/clipboard-1061850325.png)
+
+![](images/clipboard-82689432.png)
+
+![](images/clipboard-3245894593.png)
+
+# 10. Módulo Resultados de laboratorio
+
+El módulo **Resultados** permite registrar y consultar los resultados de las pruebas de laboratorio asociadas a una muestra y a los parámetros de prueba.
+
+## 10.1 Listado de resultados
+
+1.  En el menú lateral, seleccione **Resultados**.
+2.  Se mostrará una tabla con los resultados registrados, que puede incluir:
+    -   Muestra (ID de la orden o sample)
+    -   Parámetro (test o analito)
+    -   Valor reportado
+    -   Fecha del resultado
+    -   Médico asignado (si aplica)
+
+> ![](images/clipboard-1117163310.png)
+
+## 10.2 Registrar un nuevo resultado
+
+1.  Dentro del módulo **Resultados**, haga clic en el botón **“Nuevo resultado”**.
+2.  En el formulario seleccione:
+    -   Orden o muestra asociada
+    -   Parámetro de prueba (por ejemplo, Hemoglobina, Glucosa, etc.)
+    -   Valor obtenido
+    -   Fecha del resultado
+    -   Médico responsable (si el sistema lo requiere)
+3.  Pulse **“Guardar”** para almacenar el resultado.
+
+![](images/clipboard-3590185597.png)
+
+# 11. Módulo Reportes
+
+El módulo **Reportes** presenta un resumen visual del estado del sistema, como:
+
+-   Cantidad total de pacientes registrados.
+-   Número de pólizas activas.
+-   Últimos pacientes creados.
+-   Otros indicadores que se hayan implementado.
+
+Para acceder:
+
+1.  Haga clic en **Reportes** en el menú lateral.
+2.  Revise las tarjetas, tablas o gráficos que se muestran en la pantalla.
+
+![](images/clipboard-3982621152.png)
+
+# 12. Cierre de sesión y buenas prácticas
+
+Si el sistema dispone de opción de **cerrar sesión** en el menú de usuario (parte superior derecha):
+
+1.  Haga clic en el nombre de usuario o en el icono correspondiente.
+2.  Seleccione la opción **Cerrar sesión**.
+3.  Verifique que el sistema le redirige a la pantalla de inicio o login.
+
+Buenas prácticas de uso:
+
+-   No compartir su usuario y contraseña.
+-   Cerrar sesión al terminar la jornada.
+-   Verificar los datos antes de guardar o eliminar registros.
+-   Consultar al administrador del sistema en caso de dudas o errores.
+
+# 13. Soporte y contacto
+
+En caso de requerir soporte técnico o reportar un error en el sistema ClinicalLaboratory, contacte al responsable del sistema o al equipo de TI de la institución, indicando:
+
+-   Fecha y hora del incidente.
+-   Módulo donde se presentó el problema (Pacientes, Médicos, Aseguradoras, etc.).
+-   Descripción breve de lo ocurrido.
+-   Capturas de pantalla si es posible.
